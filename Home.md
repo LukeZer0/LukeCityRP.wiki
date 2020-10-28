@@ -1,1 +1,3 @@
-Welcome to the LukeCityRP wiki!
+Website: https://lukecityrp.jimdofree.com/
+Discord: https://discord.gg/6QgDGqh
+
